@@ -1,0 +1,17 @@
+langgraph
+langchain
+langchain-community
+ollama
+
+TTS==0.22.0
+transformers==4.38.2
+tokenizers==0.15.2
+accelerate
+
+torch==2.3.1
+torchvision==0.18.1
+torchaudio==2.3.1
+
+sounddevice
+soundfile
+numpy
